@@ -115,7 +115,7 @@ const wVat = bw - wFuel - wDuty;
 const brandBarsSvg = brandChart
   .map((b, i) => {
     const y = 326 + i * 33;
-    const barMax = cw - 410;
+    const barMax = cw - 425;
     const w = Math.max(24, Math.round(((b.e10 - minVal) / Math.max(1, maxVal - minVal)) * barMax));
     const col = b.membersOnly ? '#7C3AED' : b.isSupermarket ? '#059669' : '#2563EB';
     const lbl = escXml(b.name + (b.membersOnly ? ' *' : ''));
@@ -127,9 +127,9 @@ const brandBarsSvg = brandChart
   })
   .join('');
 
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660">
-  <rect width="1200" height="660" fill="#F6F3EC"/>
-  <rect x="24" y="24" width="1152" height="612" rx="18" fill="#FFFFFF" stroke="#DDD7CB" stroke-width="2"/>
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#F6F3EC"/>
+  <rect x="24" y="24" width="1152" height="652" rx="18" fill="#FFFFFF" stroke="#DDD7CB" stroke-width="2"/>
   <text x="64" y="68" font-family="Segoe UI,Arial,sans-serif" font-size="28" font-weight="700" fill="#0F172A">UK E10 Petrol Breakdown &amp; Live Brand Averages (${escXml(prettyDate)})</text>
   <text x="64" y="98" font-family="Segoe UI,Arial,sans-serif" font-size="16" fill="#475569">Source: GOV.UK Fuel Finder (OGL v3.0) via UKFuelPrices.uk · ${d.networkHealth.totalActive.toLocaleString()} active stations · 55L average tank</text>
   <rect x="64" y="132" width="${wFuel}" height="56" fill="#0D9488"/>
@@ -142,7 +142,8 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" v
   <line x1="64" y1="250" x2="1136" y2="250" stroke="#E2E8F0" stroke-width="2"/>
   <text x="64" y="286" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#0F172A">Major UK Brand E10 Averages (p/L, fresh stations)</text>
   ${brandBarsSvg}
-  <text x="64" y="618" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#64748B">*Costco requires paid membership  ·  Green = Supermarket  ·  Blue = Branded  ·  Purple = Members  ·  Auto-updated daily</text>
+  <line x1="64" y1="628" x2="1136" y2="628" stroke="#F1F5F9" stroke-width="1.5"/>
+  <text x="64" y="654" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#64748B">*Costco requires paid membership  ·  Green = Supermarket  ·  Blue = Branded  ·  Purple = Members  ·  Auto-updated daily</text>
 </svg>
 `;
 fs.writeFileSync(path.join(assetsDir, 'uk-fuel-tax-breakdown-chart.svg'), svg, 'utf8');
