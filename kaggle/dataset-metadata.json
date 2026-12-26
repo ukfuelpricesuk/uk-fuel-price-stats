@@ -1,7 +1,7 @@
 {
   "title": "UK Petrol and Diesel Prices Live Weekly",
   "id": "drai111/uk-petrol-and-diesel-prices-live-weekly",
-  "subtitle": "Weekly GOV.UK Fuel Finder dataset + growing daily UK E10, E5 & diesel time series (8,100+ stations).",
+  "subtitle": "Weekly UK fuel averages & daily E10, E5, diesel history (8,100+ stations).",
   "licenses": [
     {
       "name": "other"
