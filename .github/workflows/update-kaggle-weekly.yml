@@ -1,0 +1,61 @@
+name: Weekly Kaggle Dataset Sync
+
+on:
+  schedule:
+    # Runs once a week every Monday at 09:00 UTC (after the 08:05 UTC daily snapshot)
+    - cron: '0 9 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: weekly-kaggle-sync
+  cancel-in-progress: false
+
+jobs:
+  sync-kaggle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check Kaggle secrets configured
+        id: check
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+        run: |
+          if [ -z "$KAGGLE_USERNAME" ] || [ -z "$KAGGLE_KEY" ]; then
+            echo "Kaggle secrets (KAGGLE_USERNAME / KAGGLE_KEY) are not set yet — skipping cleanly."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Checkout repository
+        if: steps.check.outputs.ready == 'true'
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        if: steps.check.outputs.ready == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Kaggle CLI
+        if: steps.check.outputs.ready == 'true'
+        run: pip install --quiet kaggle
+
+      - name: Push fresh CSVs to Kaggle dataset
+        if: steps.check.outputs.ready == 'true'
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+        run: |
+          mkdir -p /tmp/kaggle-pkg
+          cp kaggle/dataset-metadata.json /tmp/kaggle-pkg/
+          cp data/uk-fuel-summary-latest.csv /tmp/kaggle-pkg/
+          cp data/uk-fuel-nations-latest.csv /tmp/kaggle-pkg/
+          cp data/uk-fuel-regions-latest.csv /tmp/kaggle-pkg/
+          cp data/uk-fuel-brands-latest.csv /tmp/kaggle-pkg/
+          DATE=$(python -c "import json; print(json.load(open('data/latest.json'))['day'])")
+          kaggle datasets version -p /tmp/kaggle-pkg -m "Weekly refresh (${DATE}) via UKFuelPrices.uk" --dir-mode zip
