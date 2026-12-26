@@ -118,6 +118,89 @@ histLines.push(todayRow);
 histLines.sort((a, b) => a.slice(0, 10).localeCompare(b.slice(0, 10)));
 fs.writeFileSync(histPath, [histHeader, ...histLines].join('\n') + '\n', 'utf8');
 
+// 1c. Generate live-updated SVG hero banner (replaces static PNG in README so date & counts never go stale!)
+const shortDate = new Date(`${day}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+const heroSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A1220"/>
+      <stop offset="55%" stop-color="#0E1A2E"/>
+      <stop offset="100%" stop-color="#13223B"/>
+    </linearGradient>
+    <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="16" cy="16" r="1.4" fill="#3B82F6" fill-opacity="0.16"/>
+    </pattern>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#142238"/>
+      <stop offset="100%" stop-color="#0E1829"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="440" rx="20" fill="url(#bg)"/>
+  <rect width="1280" height="440" rx="20" fill="url(#dots)"/>
+  <rect x="0.5" y="0.5" width="1279" height="439" rx="19.5" fill="none" stroke="#1E3A5F" stroke-width="1"/>
+
+  <!-- Left column -->
+  <rect x="64" y="54" width="276" height="34" rx="17" fill="#0F2948" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="202" y="76" text-anchor="middle" font-family="Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1.2" fill="#93C5FD">OPEN DATA · GOV.UK OGL v3.0</text>
+
+  <text x="64" y="162" font-family="Segoe UI,Arial,sans-serif" font-size="60" font-weight="800" fill="#F8FAFC" letter-spacing="-1">UK Fuel Price</text>
+  <text x="64" y="228" font-family="Segoe UI,Arial,sans-serif" font-size="60" font-weight="800" fill="url(#accent)" letter-spacing="-1">Stats &amp; CSVs</text>
+
+  <text x="64" y="276" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="500" fill="#CBD5E1">${d.networkHealth.totalActive.toLocaleString()} active UK stations · E10, E5 &amp; B7</text>
+  <text x="64" y="308" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="400" fill="#94A3B8">Snapshot: ${escXml(shortDate)} · Auto-updated daily</text>
+
+  <!-- Brand footer -->
+  <rect x="64" y="352" width="38" height="38" rx="9" fill="#2563EB"/>
+  <rect x="74" y="362" width="14" height="19" rx="2.5" fill="#FFFFFF"/>
+  <rect x="76.5" y="365" width="9" height="6" rx="1" fill="#2563EB"/>
+  <path d="M88 367 h3 a2.5 2.5 0 0 1 2.5 2.5 v7 a2 2 0 0 1 -2 2" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <rect x="76.5" y="374" width="3" height="5" fill="#34D399"/>
+  <rect x="81" y="372" width="3" height="7" fill="#34D399"/>
+  <text x="114" y="378" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">UKFuelPrices.uk</text>
+
+  <!-- Right column: live snapshot card -->
+  <rect x="678" y="48" width="538" height="344" rx="18" fill="url(#cardBg)" stroke="#243B5E" stroke-width="1.5"/>
+  <text x="712" y="88" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1.1" fill="#94A3B8">LIVE UK SNAPSHOT</text>
+  <circle cx="1116" cy="83" r="5" fill="#10B981"/>
+  <text x="1128" y="88" font-family="Consolas,monospace" font-size="13" font-weight="700" fill="#34D399">DAILY</text>
+  <line x1="712" y1="106" x2="1182" y2="106" stroke="#1E3352" stroke-width="1"/>
+
+  <!-- 2x2 KPI tiles -->
+  <rect x="712" y="124" width="224" height="100" rx="12" fill="#0B1424" stroke="#1E3352"/>
+  <text x="732" y="152" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#94A3B8">PETROL (E10) AVG</text>
+  <text x="732" y="192" font-family="Consolas,monospace" font-size="36" font-weight="700" fill="#34D399">${e10.toFixed(1)}p</text>
+  <text x="872" y="192" font-family="Consolas,monospace" font-size="14" fill="#64748B">/ litre</text>
+  <text x="732" y="214" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#CBD5E1">55L tank: £${nat.E10.tank55.toFixed(2)} · Low ${nat.E10.low.toFixed(1)}p</text>
+
+  <rect x="958" y="124" width="224" height="100" rx="12" fill="#0B1424" stroke="#1E3352"/>
+  <text x="978" y="152" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#94A3B8">DIESEL (B7) AVG</text>
+  <text x="978" y="192" font-family="Consolas,monospace" font-size="36" font-weight="700" fill="#60A5FA">${Number(nat.B7S.avg).toFixed(1)}p</text>
+  <text x="1118" y="192" font-family="Consolas,monospace" font-size="14" fill="#64748B">/ litre</text>
+  <text x="978" y="214" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#CBD5E1">55L tank: £${nat.B7S.tank55.toFixed(2)} · Low ${nat.B7S.low.toFixed(1)}p</text>
+
+  <rect x="712" y="240" width="224" height="84" rx="12" fill="#0B1424" stroke="#1E3352"/>
+  <text x="732" y="266" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#94A3B8">MOTORWAY PREMIUM</text>
+  <text x="732" y="302" font-family="Consolas,monospace" font-size="28" font-weight="700" fill="#FBBF24">+${seg.motorway.premiumE10Ppl.toFixed(1)}p/L</text>
+  <text x="868" y="302" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#CBD5E1">(+£${seg.motorway.premiumE10Tank55.toFixed(2)})</text>
+
+  <rect x="958" y="240" width="224" height="84" rx="12" fill="#0B1424" stroke="#1E3352"/>
+  <text x="978" y="266" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#94A3B8">HMRC TAX ON E10</text>
+  <text x="978" y="302" font-family="Consolas,monospace" font-size="28" font-weight="700" fill="#F87171">${taxPct.toFixed(1)}%</text>
+  <text x="1080" y="302" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#CBD5E1">(£${(totalTax * 0.55).toFixed(2)}/55L)</text>
+
+  <!-- Mini tax bar -->
+  <rect x="712" y="344" width="${Math.round(470 * (fuelMargin / e10))}" height="12" rx="4" fill="#0D9488"/>
+  <rect x="${712 + Math.round(470 * (fuelMargin / e10)) + 2}" y="344" width="${Math.round(470 * (DUTY_PPL / e10)) - 2}" height="12" fill="#DC2626"/>
+  <rect x="${712 + Math.round(470 * ((fuelMargin + DUTY_PPL) / e10)) + 2}" y="344" width="${Math.max(12, 470 - Math.round(470 * ((fuelMargin + DUTY_PPL) / e10)) - 2)}" height="12" rx="4" fill="#EA580C"/>
+  <text x="712" y="376" font-family="Segoe UI,Arial,sans-serif" font-size="12" fill="#94A3B8">Teal: Fuel &amp; margin · Red: ${DUTY_PPL.toFixed(2)}p Duty · Orange: 20% VAT (incl. VAT on duty)</text>
+</svg>
+`;
+fs.writeFileSync(path.join(assetsDir, 'hero-banner.svg'), heroSvg, 'utf8');
+
 // 2. Generate live-updated SVG breakdown & brand chart (zero dependencies!)
 const selected = ['Costco', 'Morrisons', 'Texaco', "Sainsbury's", 'Tesco', 'Esso', 'Asda', 'Shell', 'BP'];
 const brandChart = selected.map((name) => d.brands.find((b) => b.name === name && b.e10 !== null)).filter(Boolean);
@@ -188,7 +271,7 @@ const gapP = (seg.branded.e10 - seg.supermarket.e10).toFixed(1);
 const gapTank = ((seg.branded.e10 - seg.supermarket.e10) * 0.55).toFixed(2);
 
 const readme = `<p align="center">
-  <img src="assets/social-preview-1280x640.png" alt="UK Fuel Price Stats &amp; CSVs — UKFuelPrices.uk" width="100%" />
+  <img src="assets/hero-banner.svg" alt="UK Fuel Price Stats &amp; CSVs — UKFuelPrices.uk" width="100%" />
 </p>
 
 <h1 align="center">UK Fuel Price Stats &amp; Open Data (Auto-Updated Daily)</h1>
@@ -286,9 +369,11 @@ data/
   uk-fuel-brands-latest.csv              # All tracked UK brands (supermarket/member flags)
   uk-fuel-history-daily.csv              # Cumulative daily UK fuel price time series (never overwritten)
 assets/
-  social-preview-1280x640.png            # GitHub social preview banner
+  hero-banner.svg                        # Auto-updated daily SVG hero banner (live date & KPIs)
+  social-preview-1280x640.png            # Evergreen GitHub social preview PNG (for link shares)
   uk-fuel-tax-breakdown-chart.svg        # Auto-updated daily SVG chart
   uk-fuel-map-preview.png                # Live interactive map screenshot
+datapackage.json                         # Frictionless Data Package schema for all 5 CSVs
 scripts/
   update_snapshot.mjs                    # Daily GitHub Actions updater (zero dependencies)
 examples/
