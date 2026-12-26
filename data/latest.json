@@ -1,7 +1,7 @@
 {
   "version": "2026.2",
-  "generatedAt": "2026-12-26T15:31:05.894Z",
-  "checkedAt": "2026-12-26T15:31:05.894Z",
+  "generatedAt": "2026-12-26T16:15:53.376Z",
+  "checkedAt": "2026-12-26T16:15:53.376Z",
   "day": "2026-12-26",
   "syncCadenceMinutes": 5,
   "freshWindowDays": 14,
@@ -14,7 +14,7 @@
       "low": 131.9,
       "high": 186.9,
       "spread": 55,
-      "n": 7129,
+      "n": 7127,
       "tank55": 80.85,
       "total": 7898,
       "cheapest": {
@@ -35,7 +35,7 @@
       "low": 143.9,
       "high": 230,
       "spread": 86.1,
-      "n": 7403,
+      "n": 7402,
       "tank55": 98.34,
       "total": 8015,
       "cheapest": {
@@ -56,7 +56,7 @@
       "low": 139.9,
       "high": 211.9,
       "spread": 72,
-      "n": 4399,
+      "n": 4398,
       "tank55": 90.64,
       "total": 6244,
       "cheapest": {
@@ -105,16 +105,16 @@
     "branded": {
       "e10": 146.9,
       "b7s": 178.5,
-      "nE10": 5219,
-      "nB7S": 5469,
+      "nE10": 5217,
+      "nB7S": 5468,
       "tank55E10": 80.8,
       "tank55B7S": 98.18
     },
     "nonSupermarket": {
       "e10": 147.3,
       "b7s": 178.8,
-      "nE10": 5327,
-      "nB7S": 5552
+      "nE10": 5325,
+      "nB7S": 5551
     },
     "motorway": {
       "e10": 170.8,
@@ -181,8 +181,8 @@
       "b7sLow": 143.9,
       "tank55E10": 81.18,
       "tank55B7S": 98.84,
-      "nE10": 5657,
-      "nB7S": 5793
+      "nE10": 5655,
+      "nB7S": 5792
     },
     {
       "name": "Scotland",
@@ -216,7 +216,7 @@
       "tank55E10": 79.26,
       "tank55B7S": 97.46,
       "nE10": 277,
-      "nB7S": 288
+      "nB7S": 287
     },
     {
       "name": "Yorkshire and the Humber",
@@ -279,7 +279,7 @@
       "b7sLow": 165.9,
       "tank55E10": 81.4,
       "tank55B7S": 98.62,
-      "nE10": 584,
+      "nE10": 583,
       "nB7S": 613
     },
     {
@@ -295,7 +295,7 @@
       "b7sLow": 169,
       "tank55E10": 81.46,
       "tank55B7S": 98.73,
-      "nE10": 679,
+      "nE10": 678,
       "nB7S": 701
     },
     {
@@ -595,7 +595,7 @@
       "b7sLow": 165.9,
       "tank55E10": 80.03,
       "tank55B7S": 97.79,
-      "nE10": 309,
+      "nE10": 308,
       "nB7S": 318,
       "isSupermarket": false,
       "membersOnly": false
@@ -794,7 +794,7 @@
       "tank55E10": 81.18,
       "tank55B7S": 97.74,
       "nE10": 342,
-      "nB7S": 426,
+      "nB7S": 425,
       "isSupermarket": false,
       "membersOnly": false
     },
@@ -811,7 +811,7 @@
       "b7sLow": 167.9,
       "tank55E10": 81.29,
       "tank55B7S": 98.95,
-      "nE10": 262,
+      "nE10": 261,
       "nB7S": 265,
       "isSupermarket": false,
       "membersOnly": false
@@ -945,9 +945,9 @@
   ],
   "momentum": {
     "last24h": {
-      "checks": 209,
-      "priceChanges": 406,
-      "priceUp": 95,
+      "checks": 206,
+      "priceChanges": 407,
+      "priceUp": 96,
       "priceDown": 303,
       "avgRisePpl": 2.4,
       "avgCutPpl": 2,
@@ -957,8 +957,8 @@
         {
           "brand": "Shell",
           "up": 23,
-          "down": 97,
-          "total": 120
+          "down": 96,
+          "total": 119
         },
         {
           "brand": "BP",
@@ -1006,9 +1006,9 @@
     },
     "last7d": {
       "daysTracked": 7,
-      "priceChanges": 18690,
-      "priceUp": 3581,
-      "priceDown": 15047,
+      "priceChanges": 18694,
+      "priceUp": 3582,
+      "priceDown": 15050,
       "newStations": 2,
       "permClosures": 0,
       "tempClosures": 0,
@@ -1018,8 +1018,8 @@
   },
   "networkHealth": {
     "totalActive": 8167,
-    "reportingFreshE10": 7129,
-    "reportingFreshB7S": 7403,
+    "reportingFreshE10": 7127,
+    "reportingFreshB7S": 7402,
     "freshCoveragePct": 92.7,
     "anomaliesQuarantined": 0,
     "rebrandsTracked": 15,
@@ -1029,10 +1029,10 @@
     "phoneCoveragePct": 92.2
   },
   "quotes": {
-    "national": "According to UKFuelPrices.uk analysis of official GOV.UK Fuel Finder data on 26 December 2026, average UK unleaded petrol (E10) stands at 147.0p/L (£80.85 for a 55-litre tank across 7,129 recently reporting stations) and diesel (B7) averages 178.8p/L (£98.34 per 55-litre tank across 7,403 stations).",
+    "national": "According to UKFuelPrices.uk analysis of official GOV.UK Fuel Finder data on 26 December 2026, average UK unleaded petrol (E10) stands at 147.0p/L (£80.85 for a 55-litre tank across 7,127 recently reporting stations) and diesel (B7) averages 178.8p/L (£98.34 per 55-litre tank across 7,402 stations).",
     "supermarket": "UK supermarkets average 146.0p/L for E10 petrol and 178.8p/L for diesel — 1.3p/L cheaper than non-supermarket stations, worth £0.72 on a 55-litre petrol fill-up (Source: UKFuelPrices.uk).",
     "motorway": "Motorway service areas currently average 170.8p/L for petrol and 197.7p/L for diesel — a 23.8p/L premium over the UK petrol average, adding £13.09 to a 55-litre tank (Source: UKFuelPrices.uk).",
     "regional": "Across English regions, North East has the lowest average unleaded price at 144.1p/L while South East is highest at 148.7p/L — a regional gap of 4.6p/L (£2.53 per 55-litre tank), according to UKFuelPrices.uk.",
-    "momentum": "In the past 24 hours, UKFuelPrices.uk recorded 406 official UK pump price updates: 95 price rises versus 303 price cuts (cutting bias — more stations cutting than raising)."
+    "momentum": "In the past 24 hours, UKFuelPrices.uk recorded 407 official UK pump price updates: 96 price rises versus 303 price cuts (cutting bias — more stations cutting than raising)."
   }
 }
