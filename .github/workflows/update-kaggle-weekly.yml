@@ -21,14 +21,15 @@ jobs:
       - name: Check Kaggle secrets configured
         id: check
         env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
           KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
           KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
         run: |
-          if [ -z "$KAGGLE_USERNAME" ] || [ -z "$KAGGLE_KEY" ]; then
-            echo "Kaggle secrets (KAGGLE_USERNAME / KAGGLE_KEY) are not set yet — skipping cleanly."
-            echo "ready=false" >> "$GITHUB_OUTPUT"
-          else
+          if [ -n "$KAGGLE_API_TOKEN" ] || ( [ -n "$KAGGLE_USERNAME" ] && [ -n "$KAGGLE_KEY" ] ); then
             echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Kaggle secret (KAGGLE_API_TOKEN) not set yet — skipping cleanly."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Checkout repository
@@ -43,11 +44,12 @@ jobs:
 
       - name: Install Kaggle CLI
         if: steps.check.outputs.ready == 'true'
-        run: pip install --quiet kaggle
+        run: pip install --quiet --upgrade kaggle
 
       - name: Push fresh CSVs to Kaggle dataset
         if: steps.check.outputs.ready == 'true'
         env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
           KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
           KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
         run: |
