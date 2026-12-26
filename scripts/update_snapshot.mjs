@@ -101,6 +101,23 @@ writeCsv(
   d.brands.map((b) => [day, b.name, Boolean(b.isSupermarket), Boolean(b.membersOnly), b.stations, b.e10, b.b7s, b.e5, b.b7p, b.e10Low, b.b7sLow, b.tank55E10, b.tank55B7S, b.nE10, b.nB7S, `https://ukfuelprices.uk${b.url}`]),
 );
 
+// 1b. Append/update 1 deduplicated daily row in cumulative time series (never deletes past days!)
+const histPath = path.join(dataDir, 'uk-fuel-history-daily.csv');
+const histHeader = 'date,e10_avg_ppl,e10_median_ppl,e10_low_ppl,e10_high_ppl,b7s_avg_ppl,e5_avg_ppl,b7p_avg_ppl,supermarket_e10_ppl,branded_e10_ppl,motorway_e10_ppl,updates_24h,cuts_24h,rises_24h,active_stations,e10_fresh_n,source';
+const histLines = fs.existsSync(histPath)
+  ? fs.readFileSync(histPath, 'utf8').trim().split(/\r?\n/).slice(1).filter((l) => l.trim() && !l.startsWith(`${day},`))
+  : [];
+const todayRow = [
+  day, nat.E10.avg, nat.E10.median, nat.E10.low, nat.E10.high,
+  nat.B7S.avg, nat.E5.avg, nat.B7P.avg,
+  seg.supermarket.e10, seg.branded.e10, seg.motorway.e10,
+  mom.last24h.priceChanges, mom.last24h.priceDown, mom.last24h.priceUp,
+  d.networkHealth.totalActive, nat.E10.n, 'ukfuelprices.uk/api/press-summary',
+].map(escCsv).join(',');
+histLines.push(todayRow);
+histLines.sort((a, b) => a.slice(0, 10).localeCompare(b.slice(0, 10)));
+fs.writeFileSync(histPath, [histHeader, ...histLines].join('\n') + '\n', 'utf8');
+
 // 2. Generate live-updated SVG breakdown & brand chart (zero dependencies!)
 const selected = ['Costco', 'Morrisons', 'Texaco', "Sainsbury's", 'Tesco', 'Esso', 'Asda', 'Shell', 'BP'];
 const brandChart = selected.map((name) => d.brands.find((b) => b.name === name && b.e10 !== null)).filter(Boolean);
@@ -266,7 +283,8 @@ data/
   uk-fuel-summary-latest.csv             # National averages, segments, tax breakdown & momentum
   uk-fuel-nations-latest.csv             # 4 UK nations
   uk-fuel-regions-latest.csv             # 9 English regions
-  uk-fuel-brands-latest.csv              # 33 UK brands (with supermarket/member flags)
+  uk-fuel-brands-latest.csv              # All tracked UK brands (supermarket/member flags)
+  uk-fuel-history-daily.csv              # Cumulative daily UK fuel price time series (never overwritten)
 assets/
   social-preview-1280x640.png            # GitHub social preview banner
   uk-fuel-tax-breakdown-chart.svg        # Auto-updated daily SVG chart
