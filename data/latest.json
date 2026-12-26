@@ -1,7 +1,7 @@
 {
   "version": "2026.2",
-  "generatedAt": "2026-12-26T14:05:29.281Z",
-  "checkedAt": "2026-12-26T14:05:29.281Z",
+  "generatedAt": "2026-12-26T14:11:14.422Z",
+  "checkedAt": "2026-12-26T14:11:14.422Z",
   "day": "2026-12-26",
   "syncCadenceMinutes": 5,
   "freshWindowDays": 14,
@@ -945,20 +945,20 @@
   ],
   "momentum": {
     "last24h": {
-      "checks": 202,
-      "priceChanges": 362,
+      "checks": 203,
+      "priceChanges": 366,
       "priceUp": 94,
-      "priceDown": 260,
+      "priceDown": 264,
       "avgRisePpl": 2.4,
       "avgCutPpl": 2,
-      "stationsMoved": 154,
+      "stationsMoved": 155,
       "ratioLabel": "Cutting bias — more stations cutting than raising",
       "topMovers": [
         {
           "brand": "Shell",
           "up": 23,
-          "down": 81,
-          "total": 104
+          "down": 85,
+          "total": 108
         },
         {
           "brand": "BP",
@@ -1006,9 +1006,9 @@
     },
     "last7d": {
       "daysTracked": 7,
-      "priceChanges": 18635,
+      "priceChanges": 18639,
       "priceUp": 3580,
-      "priceDown": 14993,
+      "priceDown": 14997,
       "newStations": 2,
       "permClosures": 0,
       "tempClosures": 0,
@@ -1033,6 +1033,6 @@
     "supermarket": "UK supermarkets average 146.0p/L for E10 petrol and 178.8p/L for diesel — 1.4p/L cheaper than non-supermarket stations, worth £0.77 on a 55-litre petrol fill-up (Source: UKFuelPrices.uk).",
     "motorway": "Motorway service areas currently average 170.8p/L for petrol and 197.7p/L for diesel — a 23.8p/L premium over the UK petrol average, adding £13.09 to a 55-litre tank (Source: UKFuelPrices.uk).",
     "regional": "Across English regions, North East has the lowest average unleaded price at 144.1p/L while South East is highest at 148.7p/L — a regional gap of 4.6p/L (£2.53 per 55-litre tank), according to UKFuelPrices.uk.",
-    "momentum": "In the past 24 hours, UKFuelPrices.uk recorded 362 official UK pump price updates: 94 price rises versus 260 price cuts (cutting bias — more stations cutting than raising)."
+    "momentum": "In the past 24 hours, UKFuelPrices.uk recorded 366 official UK pump price updates: 94 price rises versus 264 price cuts (cutting bias — more stations cutting than raising)."
   }
 }

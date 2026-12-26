@@ -39,7 +39,7 @@ Daily auto-updated **UK petrol and diesel price datasets** (CSVs, JSON, live SVG
 
 ## UK Headline Averages (26 December 2026)
 
-*Source timestamp: `2026-12-26T14:05:29.281Z` · `8,167` active stations tracked · Refreshed daily by GitHub Actions*
+*Source timestamp: `2026-12-26T14:11:14.422Z` · `8,167` active stations tracked · Refreshed daily by GitHub Actions*
 
 | Fuel Grade | Avg (p/L) | Median | Low (p/L) | High (p/L) | Spread | 55L Tank | 30-Day Δ | Fresh Sites |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -61,8 +61,8 @@ Daily auto-updated **UK petrol and diesel price datasets** (CSVs, JSON, live SVG
 - **Supermarkets (`1,802` sites):** `146.0p/L` E10 (`£80.30` / 55L)
 - **Branded (`5,219` sites):** `146.9p/L` E10 (`£80.80` / 55L) — `0.9p/L` (`£0.50`) difference vs supermarkets
 - **Motorway Services (`108` sites):** `170.8p/L` E10 (`+23.8p/L` / `+£13.09` per 55L vs UK average)
-- **Past 24h Updates:** `362` official changes (`260` cuts vs `94` rises)
-- **Past 7d Updates:** `18,635` official changes
+- **Past 24h Updates:** `366` official changes (`264` cuts vs `94` rises)
+- **Past 7d Updates:** `18,639` official changes
 
 ---
 

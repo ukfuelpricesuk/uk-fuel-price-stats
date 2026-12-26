@@ -11,5 +11,5 @@ snapshot_date,category,metric,value,unit,sample_stations,notes,source_url
 2026-12-26,tax_breakdown,fuel_refining_delivery_margin,69.55,pence_per_litre,7129,47.3% of 147.0p E10 average,https://ukfuelprices.uk/uk/
 2026-12-26,tax_breakdown,hmrc_fuel_duty_flat,52.95,pence_per_litre,7129,36.0% (5p cut extended to 30 Jun 2027),https://ukfuelprices.uk/uk/
 2026-12-26,tax_breakdown,vat_20pct_total,24.50,pence_per_litre,7129,16.7% (includes 10.59p/L VAT on Duty),https://ukfuelprices.uk/uk/
-2026-12-26,momentum,price_updates_24h,362,updates,154,260 cuts vs 94 rises,https://ukfuelprices.uk/press/
-2026-12-26,momentum,price_updates_7d,18635,updates,8167,14993 cuts vs 3580 rises,https://ukfuelprices.uk/press/
+2026-12-26,momentum,price_updates_24h,366,updates,155,264 cuts vs 94 rises,https://ukfuelprices.uk/press/
+2026-12-26,momentum,price_updates_7d,18639,updates,8167,14997 cuts vs 3580 rises,https://ukfuelprices.uk/press/
