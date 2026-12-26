@@ -1,0 +1,191 @@
+{
+  "profile": "data-package",
+  "name": "uk-fuel-price-stats",
+  "title": "UK Fuel Price Stats & Open Data Snapshots",
+  "description": "Daily aggregated UK retail petrol and diesel prices compiled from official GOV.UK Fuel Finder open data (Open Government Licence v3.0) across 8,100+ active stations in England, Scotland, Wales, and Northern Ireland. Combines overwrite-in-place latest snapshots (national averages, HMRC tax breakdown, nations, English regions, tracked brands) with a cumulative append-only daily time series (data/uk-fuel-history-daily.csv).",
+  "version": "1.0.0",
+  "homepage": "https://github.com/ukfuelpricesuk/uk-fuel-price-stats",
+  "keywords": [
+    "united kingdom",
+    "fuel prices",
+    "petrol",
+    "diesel",
+    "E10",
+    "E5",
+    "energy prices",
+    "fuel duty",
+    "VAT",
+    "time series",
+    "open data"
+  ],
+  "licenses": [
+    {
+      "name": "OGL-UK-3.0",
+      "title": "Open Government Licence v3.0",
+      "path": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    },
+    {
+      "name": "MIT",
+      "title": "MIT License (compilation scripts)",
+      "path": "https://github.com/ukfuelpricesuk/uk-fuel-price-stats/blob/main/LICENSE"
+    }
+  ],
+  "sources": [
+    {
+      "title": "GOV.UK Fuel Finder open data guidance",
+      "path": "https://www.gov.uk/guidance/fuel-finder/reporting-your-fuel-prices"
+    },
+    {
+      "title": "UKFuelPrices.uk live press summary JSON endpoint (no key)",
+      "path": "https://ukfuelprices.uk/api/press-summary"
+    },
+    {
+      "title": "UKFuelPrices.uk interactive UK fuel map",
+      "path": "https://ukfuelprices.uk/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "UKFuelPrices.uk",
+      "role": "maintainer",
+      "path": "https://ukfuelprices.uk/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "uk-fuel-history-daily",
+      "path": "data/uk-fuel-history-daily.csv",
+      "title": "UK Fuel Prices Cumulative Daily Time Series",
+      "description": "Append-only daily UK average fuel prices (never overwrites prior dates). Seeded with verified October-November 2026 observations and automatically appended daily from GOV.UK Fuel Finder data.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": "date",
+        "fields": [
+          { "name": "date", "type": "date", "description": "UTC date of snapshot (YYYY-MM-DD)" },
+          { "name": "e10_avg_ppl", "type": "number", "description": "UK average standard E10 unleaded petrol price (pence per litre)" },
+          { "name": "e10_median_ppl", "type": "number", "description": "UK median E10 unleaded petrol price (pence per litre)" },
+          { "name": "e10_low_ppl", "type": "number", "description": "Lowest reported UK E10 price (pence per litre)" },
+          { "name": "e10_high_ppl", "type": "number", "description": "Highest reported UK E10 price (pence per litre)" },
+          { "name": "b7s_avg_ppl", "type": "number", "description": "UK average standard B7 diesel price (pence per litre)" },
+          { "name": "e5_avg_ppl", "type": "number", "description": "UK average super unleaded E5 petrol price (pence per litre)" },
+          { "name": "b7p_avg_ppl", "type": "number", "description": "UK average premium diesel B7P price (pence per litre)" },
+          { "name": "supermarket_e10_ppl", "type": "number", "description": "Average E10 price at UK supermarket stations (pence per litre)" },
+          { "name": "branded_e10_ppl", "type": "number", "description": "Average E10 price at branded non-supermarket stations (pence per litre)" },
+          { "name": "motorway_e10_ppl", "type": "number", "description": "Average E10 price at UK motorway service areas (pence per litre)" },
+          { "name": "updates_24h", "type": "integer", "description": "Total official GOV.UK station price updates recorded in prior 24 hours" },
+          { "name": "cuts_24h", "type": "integer", "description": "Number of price decreases recorded in prior 24 hours" },
+          { "name": "rises_24h", "type": "integer", "description": "Number of price increases recorded in prior 24 hours" },
+          { "name": "active_stations", "type": "integer", "description": "Total active UK fuel stations tracked on snapshot date" },
+          { "name": "e10_fresh_n", "type": "integer", "description": "Stations with fresh E10 price report updated within prior 14 days" },
+          { "name": "source", "type": "string", "description": "Origin endpoint or verified archive source for the daily row" }
+        ]
+      }
+    },
+    {
+      "name": "uk-fuel-summary-latest",
+      "path": "data/uk-fuel-summary-latest.csv",
+      "title": "UK Fuel Headline Summary (Latest Daily Snapshot)",
+      "description": "Overwrite-in-place daily snapshot of UK headline fuel averages, segment gaps (supermarket/branded/motorway), HMRC tax breakdown on E10 petrol (52.95p flat Fuel Duty + 20% VAT incl. VAT on duty), and 24h/7d momentum counts.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "snapshot_date", "type": "date", "description": "UTC date of the snapshot (YYYY-MM-DD)" },
+          { "name": "category", "type": "string", "description": "Metric grouping: national, segment, tax_breakdown, or momentum" },
+          { "name": "metric", "type": "string", "description": "Unique identifier for the measured statistic" },
+          { "name": "value", "type": "number", "description": "Numeric value of the metric in the unit specified" },
+          { "name": "unit", "type": "string", "description": "Unit of measurement (pence_per_litre or updates)" },
+          { "name": "sample_stations", "type": "integer", "description": "Number of fresh or moving stations contributing to this metric" },
+          { "name": "notes", "type": "string", "description": "Context such as 55L fill cost, 30-day delta, or cheapest station" },
+          { "name": "source_url", "type": "string", "description": "Corresponding live page on UKFuelPrices.uk" }
+        ]
+      }
+    },
+    {
+      "name": "uk-fuel-nations-latest",
+      "path": "data/uk-fuel-nations-latest.csv",
+      "title": "UK Fuel Averages by Nation (Latest Daily Snapshot)",
+      "description": "Overwrite-in-place daily fuel price averages, lows, 55L tank costs, and reporting counts across England, Scotland, Wales, and Northern Ireland (reconciles to 100% of active stations).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "snapshot_date", "type": "date", "description": "UTC date of snapshot (YYYY-MM-DD)" },
+          { "name": "nation", "type": "string", "description": "UK nation name (England, Scotland, Wales, Northern Ireland)" },
+          { "name": "stations_total", "type": "integer", "description": "Total active fuel stations in the nation" },
+          { "name": "e10_avg_ppl", "type": "number", "description": "Average standard E10 petrol price (pence per litre)" },
+          { "name": "b7s_avg_ppl", "type": "number", "description": "Average standard B7 diesel price (pence per litre)" },
+          { "name": "e5_avg_ppl", "type": "number", "description": "Average super unleaded E5 price (pence per litre)" },
+          { "name": "b7p_avg_ppl", "type": "number", "description": "Average premium diesel B7P price (pence per litre)" },
+          { "name": "e10_low_ppl", "type": "number", "description": "Lowest reported E10 price in nation (pence per litre)" },
+          { "name": "b7s_low_ppl", "type": "number", "description": "Lowest reported B7 diesel price in nation (pence per litre)" },
+          { "name": "e10_55l_gbp", "type": "number", "description": "Average cost of a 55-litre E10 fill-up (GBP)" },
+          { "name": "b7s_55l_gbp", "type": "number", "description": "Average cost of a 55-litre B7 diesel fill-up (GBP)" },
+          { "name": "e10_fresh_n", "type": "integer", "description": "Stations with E10 update in prior 14 days" },
+          { "name": "b7s_fresh_n", "type": "integer", "description": "Stations with B7 diesel update in prior 14 days" },
+          { "name": "page_url", "type": "string", "description": "Live UKFuelPrices.uk nation index URL" }
+        ]
+      }
+    },
+    {
+      "name": "uk-fuel-regions-latest",
+      "path": "data/uk-fuel-regions-latest.csv",
+      "title": "UK Fuel Averages by English Region (Latest Daily Snapshot)",
+      "description": "Overwrite-in-place daily fuel price averages, lows, 55L fill costs, and fresh reporting counts for all 9 English regions (excludes ~65 unmapped stations vs England national total).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "snapshot_date", "type": "date", "description": "UTC date of snapshot (YYYY-MM-DD)" },
+          { "name": "region", "type": "string", "description": "English statistical region name" },
+          { "name": "stations_total", "type": "integer", "description": "Total mapped active stations in the region" },
+          { "name": "e10_avg_ppl", "type": "number", "description": "Average standard E10 petrol price (pence per litre)" },
+          { "name": "b7s_avg_ppl", "type": "number", "description": "Average standard B7 diesel price (pence per litre)" },
+          { "name": "e5_avg_ppl", "type": "number", "description": "Average super unleaded E5 price (pence per litre)" },
+          { "name": "b7p_avg_ppl", "type": "number", "description": "Average premium diesel B7P price (pence per litre)" },
+          { "name": "e10_low_ppl", "type": "number", "description": "Lowest reported E10 price in region (pence per litre)" },
+          { "name": "b7s_low_ppl", "type": "number", "description": "Lowest reported B7 diesel price in region (pence per litre)" },
+          { "name": "e10_55l_gbp", "type": "number", "description": "Average cost of a 55-litre E10 fill-up (GBP)" },
+          { "name": "b7s_55l_gbp", "type": "number", "description": "Average cost of a 55-litre B7 diesel fill-up (GBP)" },
+          { "name": "e10_fresh_n", "type": "integer", "description": "Stations with E10 update in prior 14 days" },
+          { "name": "b7s_fresh_n", "type": "integer", "description": "Stations with B7 diesel update in prior 14 days" },
+          { "name": "page_url", "type": "string", "description": "Live UKFuelPrices.uk region index URL" }
+        ]
+      }
+    },
+    {
+      "name": "uk-fuel-brands-latest",
+      "path": "data/uk-fuel-brands-latest.csv",
+      "title": "UK Fuel Averages by Brand (Latest Daily Snapshot)",
+      "description": "Overwrite-in-place daily fuel price averages across tracked UK brands with supermarket and membership flags. Blank E5/B7P cells indicate brands that do not sell or report those premium grades.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "snapshot_date", "type": "date", "description": "UTC date of snapshot (YYYY-MM-DD)" },
+          { "name": "brand", "type": "string", "description": "Fuel brand or retailer name" },
+          { "name": "is_supermarket", "type": "boolean", "description": "True for major UK supermarket stations (Morrisons, Sainsbury's, Tesco, Asda)" },
+          { "name": "members_only", "type": "boolean", "description": "True if paid membership is required to buy fuel (Costco)" },
+          { "name": "stations_total", "type": "integer", "description": "Total active stations under this brand" },
+          { "name": "e10_avg_ppl", "type": "number", "description": "Average standard E10 petrol price (pence per litre)" },
+          { "name": "b7s_avg_ppl", "type": "number", "description": "Average standard B7 diesel price (pence per litre)" },
+          { "name": "e5_avg_ppl", "type": "number", "description": "Average super unleaded E5 price (pence per litre; blank if not sold/reported)" },
+          { "name": "b7p_avg_ppl", "type": "number", "description": "Average premium diesel B7P price (pence per litre; blank if not sold/reported)" },
+          { "name": "e10_low_ppl", "type": "number", "description": "Lowest reported E10 price for brand (pence per litre)" },
+          { "name": "b7s_low_ppl", "type": "number", "description": "Lowest reported B7 diesel price for brand (pence per litre)" },
+          { "name": "e10_55l_gbp", "type": "number", "description": "Average cost of a 55-litre E10 fill-up (GBP)" },
+          { "name": "b7s_55l_gbp", "type": "number", "description": "Average cost of a 55-litre B7 diesel fill-up (GBP)" },
+          { "name": "e10_fresh_n", "type": "integer", "description": "Brand stations with E10 update in prior 14 days" },
+          { "name": "b7s_fresh_n", "type": "integer", "description": "Brand stations with B7 diesel update in prior 14 days" },
+          { "name": "page_url", "type": "string", "description": "Live UKFuelPrices.uk brand page URL" }
+        ]
+      }
+    }
+  ]
+}
