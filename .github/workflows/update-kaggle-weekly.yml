@@ -59,5 +59,6 @@ jobs:
           cp data/uk-fuel-nations-latest.csv /tmp/kaggle-pkg/
           cp data/uk-fuel-regions-latest.csv /tmp/kaggle-pkg/
           cp data/uk-fuel-brands-latest.csv /tmp/kaggle-pkg/
+          cp data/uk-fuel-history-daily.csv /tmp/kaggle-pkg/
           DATE=$(python -c "import json; print(json.load(open('data/latest.json'))['day'])")
           kaggle datasets version -p /tmp/kaggle-pkg -m "Weekly refresh (${DATE}) via UKFuelPrices.uk" --dir-mode zip
