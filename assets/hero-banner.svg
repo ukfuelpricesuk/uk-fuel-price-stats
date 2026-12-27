@@ -29,7 +29,7 @@
   <text x="64" y="228" font-family="Segoe UI,Arial,sans-serif" font-size="60" font-weight="800" fill="url(#accent)" letter-spacing="-1">Stats &amp; CSVs</text>
 
   <text x="64" y="276" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="500" fill="#CBD5E1">8,167 active UK stations · E10, E5 &amp; B7</text>
-  <text x="64" y="308" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="400" fill="#94A3B8">Snapshot: 26 Dec 2026 · Auto-updated daily</text>
+  <text x="64" y="308" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="400" fill="#94A3B8">Snapshot: 27 Dec 2026 · Auto-updated daily</text>
 
   <!-- Brand footer -->
   <rect x="64" y="352" width="38" height="38" rx="9" fill="#2563EB"/>
