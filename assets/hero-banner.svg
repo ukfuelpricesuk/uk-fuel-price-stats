@@ -29,7 +29,7 @@
   <text x="64" y="228" font-family="Segoe UI,Arial,sans-serif" font-size="60" font-weight="800" fill="url(#accent)" letter-spacing="-1">Stats &amp; CSVs</text>
 
   <text x="64" y="276" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="500" fill="#CBD5E1">8,167 active UK stations · E10, E5 &amp; B7</text>
-  <text x="64" y="308" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="400" fill="#94A3B8">Snapshot: 27 Dec 2026 · Auto-updated daily</text>
+  <text x="64" y="308" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="400" fill="#94A3B8">Snapshot: 28 Dec 2026 · Auto-updated daily</text>
 
   <!-- Brand footer -->
   <rect x="64" y="352" width="38" height="38" rx="9" fill="#2563EB"/>
@@ -58,12 +58,12 @@
   <text x="978" y="152" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#94A3B8">DIESEL (B7) AVG</text>
   <text x="978" y="192" font-family="Consolas,monospace" font-size="36" font-weight="700" fill="#60A5FA">178.8p</text>
   <text x="1118" y="192" font-family="Consolas,monospace" font-size="14" fill="#64748B">/ litre</text>
-  <text x="978" y="214" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#CBD5E1">55L tank: £98.34 · Low 143.9p</text>
+  <text x="978" y="214" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#CBD5E1">55L tank: £98.34 · Low 144.9p</text>
 
   <rect x="712" y="240" width="224" height="84" rx="12" fill="#0B1424" stroke="#1E3352"/>
   <text x="732" y="266" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#94A3B8">MOTORWAY PREMIUM</text>
-  <text x="732" y="302" font-family="Consolas,monospace" font-size="28" font-weight="700" fill="#FBBF24">+23.8p/L</text>
-  <text x="868" y="302" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#CBD5E1">(+£13.09)</text>
+  <text x="732" y="302" font-family="Consolas,monospace" font-size="28" font-weight="700" fill="#FBBF24">+23.9p/L</text>
+  <text x="868" y="302" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#CBD5E1">(+£13.15)</text>
 
   <rect x="958" y="240" width="224" height="84" rx="12" fill="#0B1424" stroke="#1E3352"/>
   <text x="978" y="266" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#94A3B8">HMRC TAX ON E10</text>
