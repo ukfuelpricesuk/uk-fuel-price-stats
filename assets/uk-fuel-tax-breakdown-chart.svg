@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
   <rect width="1200" height="700" fill="#F6F3EC"/>
   <rect x="24" y="24" width="1152" height="652" rx="18" fill="#FFFFFF" stroke="#DDD7CB" stroke-width="2"/>
-  <text x="64" y="68" font-family="Segoe UI,Arial,sans-serif" font-size="28" font-weight="700" fill="#0F172A">UK E10 Petrol Breakdown &amp; Live Brand Averages (28 December 2026)</text>
+  <text x="64" y="68" font-family="Segoe UI,Arial,sans-serif" font-size="28" font-weight="700" fill="#0F172A">UK E10 Petrol Breakdown &amp; Live Brand Averages (29 December 2026)</text>
   <text x="64" y="98" font-family="Segoe UI,Arial,sans-serif" font-size="16" fill="#475569">Source: GOV.UK Fuel Finder (OGL v3.0) via UKFuelPrices.uk · 8,167 active stations · 55L average tank</text>
   <rect x="64" y="132" width="507" height="56" fill="#0D9488"/>
   <rect x="571" y="132" width="386" height="56" fill="#DC2626"/>
@@ -15,40 +15,40 @@
   
       <text x="64" y="344" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#0F172A">Costco *</text>
       <rect x="210" y="326" width="775" height="24" rx="6" fill="#F1F5F9"/>
-      <rect x="210" y="326" width="178" height="24" rx="6" fill="#7C3AED"/>
-      <text x="1003" y="343" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#0F172A">138.9p (n=23)</text>
+      <rect x="210" y="326" width="173" height="24" rx="6" fill="#7C3AED"/>
+      <text x="1003" y="343" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#0F172A">138.8p (n=23)</text>
       <text x="64" y="377" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#0F172A">Morrisons</text>
       <rect x="210" y="359" width="775" height="24" rx="6" fill="#F1F5F9"/>
       <rect x="210" y="359" width="410" height="24" rx="6" fill="#059669"/>
-      <text x="1003" y="376" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#0F172A">144.0p (n=310)</text>
+      <text x="1003" y="376" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#0F172A">144.0p (n=247)</text>
       <text x="64" y="410" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#0F172A">Texaco</text>
       <rect x="210" y="392" width="775" height="24" rx="6" fill="#F1F5F9"/>
-      <rect x="210" y="392" width="460" height="24" rx="6" fill="#2563EB"/>
-      <text x="1003" y="409" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#0F172A">145.1p (n=388)</text>
+      <rect x="210" y="392" width="451" height="24" rx="6" fill="#2563EB"/>
+      <text x="1003" y="409" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#0F172A">144.9p (n=363)</text>
       <text x="64" y="443" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#0F172A">Sainsbury's</text>
       <rect x="210" y="425" width="775" height="24" rx="6" fill="#F1F5F9"/>
-      <rect x="210" y="425" width="474" height="24" rx="6" fill="#059669"/>
-      <text x="1003" y="442" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#0F172A">145.4p (n=273)</text>
+      <rect x="210" y="425" width="470" height="24" rx="6" fill="#059669"/>
+      <text x="1003" y="442" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#0F172A">145.3p (n=269)</text>
       <text x="64" y="476" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#0F172A">Tesco</text>
       <rect x="210" y="458" width="775" height="24" rx="6" fill="#F1F5F9"/>
       <rect x="210" y="458" width="497" height="24" rx="6" fill="#059669"/>
-      <text x="1003" y="475" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#0F172A">145.9p (n=496)</text>
+      <text x="1003" y="475" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#0F172A">145.9p (n=473)</text>
       <text x="64" y="509" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#0F172A">Esso</text>
       <rect x="210" y="491" width="775" height="24" rx="6" fill="#F1F5F9"/>
-      <rect x="210" y="491" width="547" height="24" rx="6" fill="#2563EB"/>
-      <text x="1003" y="508" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#0F172A">147.0p (n=1081)</text>
+      <rect x="210" y="491" width="543" height="24" rx="6" fill="#2563EB"/>
+      <text x="1003" y="508" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#0F172A">146.9p (n=987)</text>
       <text x="64" y="542" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#0F172A">Asda</text>
       <rect x="210" y="524" width="775" height="24" rx="6" fill="#F1F5F9"/>
-      <rect x="210" y="524" width="579" height="24" rx="6" fill="#059669"/>
-      <text x="1003" y="541" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#0F172A">147.7p (n=672)</text>
+      <rect x="210" y="524" width="584" height="24" rx="6" fill="#059669"/>
+      <text x="1003" y="541" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#0F172A">147.8p (n=645)</text>
       <text x="64" y="575" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#0F172A">Shell</text>
       <rect x="210" y="557" width="775" height="24" rx="6" fill="#F1F5F9"/>
       <rect x="210" y="557" width="625" height="24" rx="6" fill="#2563EB"/>
-      <text x="1003" y="574" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#0F172A">148.7p (n=825)</text>
+      <text x="1003" y="574" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#0F172A">148.7p (n=790)</text>
       <text x="64" y="608" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#0F172A">BP</text>
       <rect x="210" y="590" width="775" height="24" rx="6" fill="#F1F5F9"/>
       <rect x="210" y="590" width="656" height="24" rx="6" fill="#2563EB"/>
-      <text x="1003" y="607" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#0F172A">149.4p (n=1021)</text>
+      <text x="1003" y="607" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#0F172A">149.4p (n=973)</text>
   <line x1="64" y1="628" x2="1136" y2="628" stroke="#F1F5F9" stroke-width="1.5"/>
   <text x="64" y="654" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#64748B">*Costco requires paid membership  ·  Green = Supermarket  ·  Blue = Branded  ·  Purple = Members  ·  Auto-updated daily</text>
 </svg>

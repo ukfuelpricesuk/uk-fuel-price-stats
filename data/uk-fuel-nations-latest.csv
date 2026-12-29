@@ -1,5 +1,5 @@
 snapshot_date,nation,stations_total,e10_avg_ppl,b7s_avg_ppl,e5_avg_ppl,b7p_avg_ppl,e10_low_ppl,b7s_low_ppl,e10_55l_gbp,b7s_55l_gbp,e10_fresh_n,b7s_fresh_n,page_url
-2026-12-28,Northern Ireland,596,138,166.6,147.4,174.3,131.9,149.9,75.9,91.63,389,466,https://ukfuelprices.uk/northern-ireland/
-2026-12-28,Wales,469,146.1,178,163,197.6,138.9,167.9,80.36,97.9,399,429,https://ukfuelprices.uk/wales/
-2026-12-28,England,6288,147.6,179.7,165.6,199.5,136.9,144.9,81.18,98.84,5533,5755,https://ukfuelprices.uk/england/
-2026-12-28,Scotland,814,147.9,179.8,165.2,199.5,137.7,165.9,81.35,98.89,650,696,https://ukfuelprices.uk/scotland/
+2026-12-29,Northern Ireland,596,137.8,166.4,147.2,174.4,131.9,149.9,75.79,91.52,365,443,https://ukfuelprices.uk/northern-ireland/
+2026-12-29,Wales,469,146.1,177.9,162.9,197.5,138.9,167.9,80.36,97.85,370,416,https://ukfuelprices.uk/wales/
+2026-12-29,England,6288,147.6,179.5,165.5,199.3,136.9,144.9,81.18,98.73,5230,5636,https://ukfuelprices.uk/england/
+2026-12-29,Scotland,814,148,179.7,165.4,199.4,137.7,167.9,81.4,98.84,580,673,https://ukfuelprices.uk/scotland/

@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Stations-8%2C167%20Active-059669?style=flat-square" alt="Active Stations" />
   <img src="https://img.shields.io/badge/Auto%20Update-Daily%2008%3A05%20UTC-0D9488?style=flat-square" alt="Daily Auto Update" />
   <img src="https://img.shields.io/badge/Data%20Licence-OGL%20v3.0-0F172A?style=flat-square" alt="OGL v3.0" />
-  <img src="https://img.shields.io/badge/Updated-2026--12--28-F59E0B?style=flat-square" alt="Last Updated 2026-12-28" />
+  <img src="https://img.shields.io/badge/Updated-2026--12--29-F59E0B?style=flat-square" alt="Last Updated 2026-12-29" />
 </p>
 
 Daily auto-updated **UK petrol and diesel price datasets** (CSVs, JSON, live SVG chart, and Python/Node API scripts) compiled from official **GOV.UK Fuel Finder** open data (Open Government Licence v3.0) via **[UKFuelPrices.uk](https://ukfuelprices.uk/)**.
@@ -29,7 +29,7 @@ Daily auto-updated **UK petrol and diesel price datasets** (CSVs, JSON, live SVG
 
 ---
 
-## Visual Breakdown (28 December 2026)
+## Visual Breakdown (29 December 2026)
 
 <p align="center">
   <img src="assets/uk-fuel-tax-breakdown-chart.svg" alt="UK E10 Petrol Breakdown and Brand Averages" width="100%" />
@@ -37,16 +37,16 @@ Daily auto-updated **UK petrol and diesel price datasets** (CSVs, JSON, live SVG
 
 ---
 
-## UK Headline Averages (28 December 2026)
+## UK Headline Averages (29 December 2026)
 
-*Source timestamp: `2026-12-28T09:00:49.956Z` · `8,167` active stations tracked · Refreshed daily by GitHub Actions*
+*Source timestamp: `2026-12-29T08:50:27.755Z` · `8,167` active stations tracked · Refreshed daily by GitHub Actions*
 
 | Fuel Grade | Avg (p/L) | Median | Low (p/L) | High (p/L) | Spread | 55L Tank | 30-Day Δ | Fresh Sites |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| **Petrol (E10)** | `147.0p` | `146.9p` | `131.9p` | `186.9p` | `55.0p` | `£80.85` | `-9p` | `6,971` |
-| **Diesel (B7)** | `178.8p` | `178.9p` | `144.9p` | `230.0p` | `85.1p` | `£98.34` | `-9.9p` | `7,346` |
-| **Super Unleaded (E5)** | `164.8p` | `164.9p` | `139.9p` | `211.9p` | `72.0p` | `£90.64` | `-10.4p` | `4,318` |
-| **Premium Diesel (B7P)** | `198.7p` | `199.9p` | `159.9p` | `220.9p` | `61.0p` | `£109.29` | `-9.5p` | `3,647` |
+| **Petrol (E10)** | `147.0p` | `146.9p` | `131.9p` | `186.9p` | `55.0p` | `£80.85` | `-8.8p` | `6,545` |
+| **Diesel (B7)** | `178.7p` | `178.9p` | `144.9p` | `230.0p` | `85.1p` | `£98.29` | `-9.9p` | `7,168` |
+| **Super Unleaded (E5)** | `164.7p` | `163.9p` | `139.9p` | `211.9p` | `72.0p` | `£90.59` | `-10.3p` | `4,099` |
+| **Premium Diesel (B7P)** | `198.5p` | `199.9p` | `159.9p` | `220.9p` | `61.0p` | `£109.18` | `-9.7p` | `3,541` |
 
 ### Tax Breakdown on Average `147.0p/L` E10 (`55L = £80.85`)
 
@@ -58,11 +58,11 @@ Daily auto-updated **UK petrol and diesel price datasets** (CSVs, JSON, live SVG
 | **Total Tax to HMRC** | **`77.45p`** | **`£42.60`** | **`52.7%`** |
 
 ### Segments &amp; Live Momentum
-- **Supermarkets (`1,746` sites):** `146.1p/L` E10 (`£80.36` / 55L)
-- **Branded (`5,117` sites):** `146.8p/L` E10 (`£80.74` / 55L) — `0.7p/L` (`£0.39`) difference vs supermarkets
-- **Motorway Services (`108` sites):** `170.9p/L` E10 (`+23.9p/L` / `+£13.15` per 55L vs UK average)
-- **Past 24h Updates:** `912` official changes (`516` cuts vs `396` rises)
-- **Past 7d Updates:** `13,747` official changes
+- **Supermarkets (`1,629` sites):** `146.2p/L` E10 (`£80.41` / 55L)
+- **Branded (`4,810` sites):** `146.8p/L` E10 (`£80.74` / 55L) — `0.6p/L` (`£0.33`) difference vs supermarkets
+- **Motorway Services (`106` sites):** `170.9p/L` E10 (`+23.9p/L` / `+£13.15` per 55L vs UK average)
+- **Past 24h Updates:** `1316` official changes (`1192` cuts vs `124` rises)
+- **Past 7d Updates:** `10,945` official changes
 
 ---
 
@@ -70,61 +70,61 @@ Daily auto-updated **UK petrol and diesel price datasets** (CSVs, JSON, live SVG
 
 | Nation | Total Sites | E10 Avg | B7 Diesel Avg | E5 Avg | E10 Low | 55L E10 |
 |---|---:|---:|---:|---:|---:|---:|
-| [Northern Ireland](https://ukfuelprices.uk/northern-ireland/) | 596 | 138.0p | 166.6p | 147.4p | 131.9p | £75.90 |
-| [Wales](https://ukfuelprices.uk/wales/) | 469 | 146.1p | 178.0p | 163.0p | 138.9p | £80.36 |
-| [England](https://ukfuelprices.uk/england/) | 6288 | 147.6p | 179.7p | 165.6p | 136.9p | £81.18 |
-| [Scotland](https://ukfuelprices.uk/scotland/) | 814 | 147.9p | 179.8p | 165.2p | 137.7p | £81.35 |
+| [Northern Ireland](https://ukfuelprices.uk/northern-ireland/) | 596 | 137.8p | 166.4p | 147.2p | 131.9p | £75.79 |
+| [Wales](https://ukfuelprices.uk/wales/) | 469 | 146.1p | 177.9p | 162.9p | 138.9p | £80.36 |
+| [England](https://ukfuelprices.uk/england/) | 6288 | 147.6p | 179.5p | 165.5p | 136.9p | £81.18 |
+| [Scotland](https://ukfuelprices.uk/scotland/) | 814 | 148.0p | 179.7p | 165.4p | 137.7p | £81.40 |
 
 ## English Regions
 
 | Region | Total Sites | E10 Avg | B7 Diesel Avg | E5 Avg | E10 Low | 55L E10 |
 |---|---:|---:|---:|---:|---:|---:|
-| [North East](https://ukfuelprices.uk/region/north-east/) | 306 | 144.1p | 177.2p | 162.3p | 139.6p | £79.26 |
-| [Yorkshire and the Humber](https://ukfuelprices.uk/region/yorkshire-and-the-humber/) | 630 | 146.1p | 178.6p | 164.0p | 139.5p | £80.36 |
-| [North West](https://ukfuelprices.uk/region/north-west/) | 878 | 146.6p | 179.4p | 164.3p | 137.9p | £80.63 |
-| [East Midlands](https://ukfuelprices.uk/region/east-midlands/) | 647 | 147.9p | 179.7p | 165.6p | 138.6p | £81.35 |
-| [West Midlands](https://ukfuelprices.uk/region/west-midlands/) | 667 | 148.0p | 179.2p | 165.8p | 136.9p | £81.40 |
-| [South West](https://ukfuelprices.uk/region/south-west/) | 786 | 148.1p | 179.4p | 165.6p | 138.9p | £81.46 |
-| [London](https://ukfuelprices.uk/region/london/) | 512 | 148.3p | 180.6p | 167.1p | 139.9p | £81.57 |
-| [East of England](https://ukfuelprices.uk/region/east-of-england/) | 747 | 148.6p | 180.2p | 166.4p | 137.6p | £81.73 |
-| [South East](https://ukfuelprices.uk/region/south-east/) | 1050 | 148.7p | 180.8p | 167.3p | 136.9p | £81.79 |
+| [North East](https://ukfuelprices.uk/region/north-east/) | 306 | 144.1p | 177.1p | 162.3p | 139.6p | £79.26 |
+| [Yorkshire and the Humber](https://ukfuelprices.uk/region/yorkshire-and-the-humber/) | 630 | 146.0p | 178.5p | 163.9p | 139.5p | £80.30 |
+| [North West](https://ukfuelprices.uk/region/north-west/) | 878 | 146.6p | 179.3p | 164.3p | 137.9p | £80.63 |
+| [East Midlands](https://ukfuelprices.uk/region/east-midlands/) | 647 | 147.9p | 179.6p | 165.2p | 138.6p | £81.35 |
+| [South West](https://ukfuelprices.uk/region/south-west/) | 786 | 148.0p | 179.3p | 165.4p | 138.9p | £81.40 |
+| [West Midlands](https://ukfuelprices.uk/region/west-midlands/) | 667 | 148.0p | 179.0p | 165.7p | 136.9p | £81.40 |
+| [London](https://ukfuelprices.uk/region/london/) | 512 | 148.3p | 180.5p | 167.1p | 138.9p | £81.57 |
+| [East of England](https://ukfuelprices.uk/region/east-of-england/) | 747 | 148.5p | 180.1p | 166.0p | 137.6p | £81.68 |
+| [South East](https://ukfuelprices.uk/region/south-east/) | 1050 | 148.7p | 180.7p | 167.2p | 136.9p | £81.79 |
 
 ## All Tracked Brands (Sorted by E10 Average)
 
 | Brand | Type | E10 Fresh | E10 Avg | B7 Avg | E5 Avg | 55L E10 |
 |---|---|---:|---:|---:|---:|---:|
-| [Go](https://ukfuelprices.uk/brand/go/) | Branded | 35 | 136.4p | 165.8p | 146.7p | £75.02 |
+| [Go](https://ukfuelprices.uk/brand/go/) | Branded | 34 | 136.0p | 165.8p | 146.7p | £74.80 |
 | [Nicholl Oils](https://ukfuelprices.uk/brand/nicholl-oils/) | Branded | 23 | 137.5p | 167.1p | 152.9p | £75.63 |
-| [Maxol](https://ukfuelprices.uk/brand/maxol/) | Branded | 91 | 137.7p | 167.0p | 147.4p | £75.73 |
-| [Solo](https://ukfuelprices.uk/brand/solo/) | Branded | 25 | 138.4p | 167.2p | 151.5p | £76.12 |
-| [Emo](https://ukfuelprices.uk/brand/emo/) | Branded | 12 | 138.6p | 167.6p | — | £76.23 |
-| [Costco](https://ukfuelprices.uk/brand/costco/) | Members | 23 | 138.9p | 171.0p | 149.2p | £76.40 |
-| [Circle K](https://ukfuelprices.uk/brand/circle-k/) | Branded | 39 | 139.6p | 166.1p | 148.2p | £76.78 |
+| [Maxol](https://ukfuelprices.uk/brand/maxol/) | Branded | 90 | 137.6p | 167.0p | 147.1p | £75.68 |
+| [Solo](https://ukfuelprices.uk/brand/solo/) | Branded | 19 | 138.2p | 166.7p | 151.6p | £76.01 |
+| [Emo](https://ukfuelprices.uk/brand/emo/) | Branded | 11 | 138.7p | 167.7p | — | £76.29 |
+| [Costco](https://ukfuelprices.uk/brand/costco/) | Members | 23 | 138.8p | 170.9p | 149.0p | £76.34 |
+| [Circle K](https://ukfuelprices.uk/brand/circle-k/) | Branded | 31 | 139.6p | 165.8p | 148.2p | £76.78 |
 | [Tate Oil](https://ukfuelprices.uk/brand/tate-oil/) | Branded | 6 | 143.9p | 176.8p | 164.0p | £79.15 |
-| [Morrisons](https://ukfuelprices.uk/brand/morrisons/) | Supermarket | 310 | 144.0p | 176.3p | 160.8p | £79.20 |
-| [Texaco](https://ukfuelprices.uk/brand/texaco/) | Branded | 388 | 145.1p | 176.6p | 162.8p | £79.81 |
-| [Spar](https://ukfuelprices.uk/brand/spar/) | Branded | 25 | 145.3p | 176.0p | 156.2p | £79.92 |
-| [Jet](https://ukfuelprices.uk/brand/jet/) | Branded | 301 | 145.4p | 177.7p | 164.1p | £79.97 |
-| [Sainsbury's](https://ukfuelprices.uk/brand/sainsbury-s/) | Supermarket | 273 | 145.4p | 177.7p | 157.4p | £79.97 |
-| [Co-op](https://ukfuelprices.uk/brand/co-op/) | Branded | 21 | 145.4p | 177.4p | 158.1p | £79.97 |
-| [Valero](https://ukfuelprices.uk/brand/valero/) | Branded | 172 | 145.7p | 177.3p | 165.1p | £80.13 |
-| [Tesco](https://ukfuelprices.uk/brand/tesco/) | Supermarket | 496 | 145.9p | 178.7p | 156.5p | £80.25 |
-| [Total](https://ukfuelprices.uk/brand/total/) | Branded | 31 | 146.0p | 178.8p | 165.9p | £80.30 |
-| [Harvest Energy](https://ukfuelprices.uk/brand/harvest-energy/) | Branded | 13 | 146.1p | 179.7p | 168.4p | £80.36 |
-| [Essar](https://ukfuelprices.uk/brand/essar/) | Branded | 44 | 146.2p | 177.0p | 165.9p | £80.41 |
+| [Morrisons](https://ukfuelprices.uk/brand/morrisons/) | Supermarket | 247 | 144.0p | 176.3p | 160.8p | £79.20 |
+| [Texaco](https://ukfuelprices.uk/brand/texaco/) | Branded | 363 | 144.9p | 176.4p | 162.6p | £79.69 |
+| [Sainsbury's](https://ukfuelprices.uk/brand/sainsbury-s/) | Supermarket | 269 | 145.3p | 177.7p | 157.4p | £79.92 |
+| [Spar](https://ukfuelprices.uk/brand/spar/) | Branded | 24 | 145.3p | 175.9p | 156.3p | £79.92 |
+| [Jet](https://ukfuelprices.uk/brand/jet/) | Branded | 282 | 145.4p | 177.6p | 163.4p | £79.97 |
+| [Co-op](https://ukfuelprices.uk/brand/co-op/) | Branded | 18 | 145.5p | 177.4p | 158.5p | £80.03 |
+| [Valero](https://ukfuelprices.uk/brand/valero/) | Branded | 161 | 145.6p | 177.2p | 165.1p | £80.08 |
+| [Total](https://ukfuelprices.uk/brand/total/) | Branded | 29 | 145.7p | 178.0p | 165.4p | £80.13 |
+| [Tesco](https://ukfuelprices.uk/brand/tesco/) | Supermarket | 473 | 145.9p | 178.6p | 156.4p | £80.25 |
+| [Harvest Energy](https://ukfuelprices.uk/brand/harvest-energy/) | Branded | 13 | 146.0p | 179.6p | 168.3p | £80.30 |
+| [Essar](https://ukfuelprices.uk/brand/essar/) | Branded | 42 | 146.1p | 176.9p | 165.9p | £80.36 |
 | [Applegreen](https://ukfuelprices.uk/brand/applegreen/) | Branded | 13 | 146.5p | 177.5p | 160.9p | £80.58 |
-| [Esso](https://ukfuelprices.uk/brand/esso/) | Branded | 1081 | 147.0p | 179.0p | 164.6p | £80.85 |
-| [EG On The Move](https://ukfuelprices.uk/brand/eg-on-the-move/) | Branded | 154 | 147.1p | 180.7p | 166.8p | £80.91 |
-| [Independent](https://ukfuelprices.uk/brand/independent/) | Branded | 330 | 147.5p | 177.6p | 162.6p | £81.13 |
-| [Murco](https://ukfuelprices.uk/brand/murco/) | Branded | 141 | 147.6p | 178.9p | 167.5p | £81.18 |
-| [Asda](https://ukfuelprices.uk/brand/asda/) | Supermarket | 672 | 147.7p | 180.5p | 169.1p | £81.23 |
-| [Gulf](https://ukfuelprices.uk/brand/gulf/) | Branded | 257 | 147.8p | 179.8p | 166.2p | £81.29 |
-| [Shell](https://ukfuelprices.uk/brand/shell/) | Branded | 825 | 148.7p | 180.9p | 170.8p | £81.79 |
-| [BP](https://ukfuelprices.uk/brand/bp/) | Branded | 1021 | 149.4p | 181.0p | 169.2p | £82.17 |
-| [Pace](https://ukfuelprices.uk/brand/pace/) | Branded | 28 | 149.5p | 180.1p | 165.9p | £82.23 |
-| [Gleaner](https://ukfuelprices.uk/brand/gleaner/) | Branded | 23 | 151.1p | 181.3p | 170.7p | £83.11 |
-| [Highland Fuels](https://ukfuelprices.uk/brand/highland-fuels/) | Branded | 18 | 151.1p | 180.3p | 171.5p | £83.11 |
-| [Central Convenience](https://ukfuelprices.uk/brand/central-convenience/) | Branded | 17 | 151.8p | 182.2p | 165.4p | £83.49 |
+| [Esso](https://ukfuelprices.uk/brand/esso/) | Branded | 987 | 146.9p | 178.9p | 164.4p | £80.80 |
+| [EG On The Move](https://ukfuelprices.uk/brand/eg-on-the-move/) | Branded | 164 | 146.9p | 179.9p | 166.7p | £80.80 |
+| [Independent](https://ukfuelprices.uk/brand/independent/) | Branded | 307 | 147.3p | 177.4p | 162.4p | £81.02 |
+| [Murco](https://ukfuelprices.uk/brand/murco/) | Branded | 134 | 147.4p | 178.6p | 166.8p | £81.07 |
+| [Gulf](https://ukfuelprices.uk/brand/gulf/) | Branded | 238 | 147.6p | 179.6p | 166.3p | £81.18 |
+| [Asda](https://ukfuelprices.uk/brand/asda/) | Supermarket | 645 | 147.8p | 180.3p | 169.2p | £81.29 |
+| [Shell](https://ukfuelprices.uk/brand/shell/) | Branded | 790 | 148.7p | 180.8p | 170.9p | £81.79 |
+| [BP](https://ukfuelprices.uk/brand/bp/) | Branded | 973 | 149.4p | 181.0p | 169.0p | £82.17 |
+| [Pace](https://ukfuelprices.uk/brand/pace/) | Branded | 25 | 149.9p | 180.4p | 163.2p | £82.45 |
+| [Gleaner](https://ukfuelprices.uk/brand/gleaner/) | Branded | 22 | 150.6p | 180.8p | 169.9p | £82.83 |
+| [Highland Fuels](https://ukfuelprices.uk/brand/highland-fuels/) | Branded | 18 | 151.1p | 180.3p | 169.7p | £83.11 |
+| [Central Convenience](https://ukfuelprices.uk/brand/central-convenience/) | Branded | 16 | 151.8p | 182.2p | 165.4p | £83.49 |
 | [Welcome Break](https://ukfuelprices.uk/brand/welcome-break/) | Branded | 38 | 165.8p | 182.8p | 177.8p | £91.19 |
 
 ---
