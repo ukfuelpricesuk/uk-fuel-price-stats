@@ -1,15 +1,15 @@
 snapshot_date,category,metric,value,unit,sample_stations,notes,source_url
-2026-12-29,national,E10_petrol_avg,147,pence_per_litre,6545,55L tank GBP 80.85; 30d delta -8.8p,https://ukfuelprices.uk/uk/
-2026-12-29,national,E10_petrol_low,131.9,pence_per_litre,6545,"Go Millenium Way, Craigavon (BT66 8DH)",https://ukfuelprices.uk/uk/
-2026-12-29,national,E10_petrol_high,186.9,pence_per_litre,6545,Spread 55p/L,https://ukfuelprices.uk/uk/
-2026-12-29,national,B7S_diesel_avg,178.7,pence_per_litre,7168,55L tank GBP 98.29; 30d delta -9.9p,https://ukfuelprices.uk/uk/
-2026-12-29,national,E5_super_unleaded_avg,164.7,pence_per_litre,4099,55L tank GBP 90.59; 30d delta -10.3p,https://ukfuelprices.uk/super-unleaded-prices/
-2026-12-29,national,B7P_premium_diesel_avg,198.5,pence_per_litre,3541,55L tank GBP 109.18; 30d delta -9.7p,https://ukfuelprices.uk/uk/
-2026-12-29,segment,supermarket_E10_avg,146.2,pence_per_litre,1629,55L tank GBP 80.41,https://ukfuelprices.uk/supermarket-fuel-prices/
-2026-12-29,segment,branded_E10_avg,146.8,pence_per_litre,4810,55L tank GBP 80.74,https://ukfuelprices.uk/supermarket-fuel-prices/
-2026-12-29,segment,motorway_E10_avg,170.9,pence_per_litre,106,+23.9p/L vs UK avg,https://ukfuelprices.uk/motorways/
-2026-12-29,tax_breakdown,fuel_refining_delivery_margin,69.55,pence_per_litre,6545,47.3% of 147.0p E10 average,https://ukfuelprices.uk/uk/
-2026-12-29,tax_breakdown,hmrc_fuel_duty_flat,52.95,pence_per_litre,6545,36.0% (5p cut extended to 30 Jun 2027),https://ukfuelprices.uk/uk/
-2026-12-29,tax_breakdown,vat_20pct_total,24.50,pence_per_litre,6545,16.7% (includes 10.59p/L VAT on Duty),https://ukfuelprices.uk/uk/
-2026-12-29,momentum,price_updates_24h,1316,updates,570,1192 cuts vs 124 rises,https://ukfuelprices.uk/press/
-2026-12-29,momentum,price_updates_7d,10945,updates,8167,7734 cuts vs 3166 rises,https://ukfuelprices.uk/press/
+2026-12-30,national,E10_petrol_avg,146.9,pence_per_litre,6094,55L tank GBP 80.8; 30d delta -8p,https://ukfuelprices.uk/uk/
+2026-12-30,national,E10_petrol_low,131.9,pence_per_litre,6094,"Go Millenium Way, Craigavon (BT66 8DH)",https://ukfuelprices.uk/uk/
+2026-12-30,national,E10_petrol_high,182,pence_per_litre,6094,Spread 50.1p/L,https://ukfuelprices.uk/uk/
+2026-12-30,national,B7S_diesel_avg,178.6,pence_per_litre,6948,55L tank GBP 98.23; 30d delta -9.3p,https://ukfuelprices.uk/uk/
+2026-12-30,national,E5_super_unleaded_avg,164.4,pence_per_litre,3828,55L tank GBP 90.42; 30d delta -9.9p,https://ukfuelprices.uk/super-unleaded-prices/
+2026-12-30,national,B7P_premium_diesel_avg,198.6,pence_per_litre,3413,55L tank GBP 109.23; 30d delta -9p,https://ukfuelprices.uk/uk/
+2026-12-30,segment,supermarket_E10_avg,146.2,pence_per_litre,1511,55L tank GBP 80.41,https://ukfuelprices.uk/supermarket-fuel-prices/
+2026-12-30,segment,branded_E10_avg,146.8,pence_per_litre,4509,55L tank GBP 80.74,https://ukfuelprices.uk/supermarket-fuel-prices/
+2026-12-30,segment,motorway_E10_avg,169.9,pence_per_litre,74,+23p/L vs UK avg,https://ukfuelprices.uk/motorways/
+2026-12-30,tax_breakdown,fuel_refining_delivery_margin,69.47,pence_per_litre,6094,47.3% of 146.9p E10 average,https://ukfuelprices.uk/uk/
+2026-12-30,tax_breakdown,hmrc_fuel_duty_flat,52.95,pence_per_litre,6094,36.0% (5p cut extended to 30 Jun 2027),https://ukfuelprices.uk/uk/
+2026-12-30,tax_breakdown,vat_20pct_total,24.48,pence_per_litre,6094,16.7% (includes 10.59p/L VAT on Duty),https://ukfuelprices.uk/uk/
+2026-12-30,momentum,price_updates_24h,2422,updates,1356,2205 cuts vs 206 rises,https://ukfuelprices.uk/press/
+2026-12-30,momentum,price_updates_7d,8762,updates,8167,7020 cuts vs 1687 rises,https://ukfuelprices.uk/press/
