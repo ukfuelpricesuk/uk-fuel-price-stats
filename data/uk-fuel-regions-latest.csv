@@ -1,10 +1,10 @@
 snapshot_date,region,stations_total,e10_avg_ppl,b7s_avg_ppl,e5_avg_ppl,b7p_avg_ppl,e10_low_ppl,b7s_low_ppl,e10_55l_gbp,b7s_55l_gbp,e10_fresh_n,b7s_fresh_n,page_url
-2027-01-01,North East,306,144.1,176.1,162.1,195.6,138.9,167.9,79.26,96.86,183,260,https://ukfuelprices.uk/region/north-east/
-2027-01-01,Yorkshire and the Humber,630,145.7,177.6,164.2,196.3,139.5,168.9,80.13,97.68,446,555,https://ukfuelprices.uk/region/yorkshire-and-the-humber/
-2027-01-01,North West,878,146.2,178.2,164.9,197.7,137.7,144.9,80.41,98.01,534,739,https://ukfuelprices.uk/region/north-west/
-2027-01-01,West Midlands,667,147.3,178,166.4,198.3,136.9,162.9,81.02,97.9,472,572,https://ukfuelprices.uk/region/west-midlands/
-2027-01-01,South West,786,147.4,178.2,164.8,197.5,138.7,167.9,81.07,98.01,506,647,https://ukfuelprices.uk/region/south-west/
-2027-01-01,East Midlands,646,147.7,178.7,165.5,197.8,137.7,168.9,81.23,98.29,438,520,https://ukfuelprices.uk/region/east-midlands/
-2027-01-01,London,512,147.9,179.6,166.4,199.8,138.9,167.9,81.35,98.78,404,477,https://ukfuelprices.uk/region/london/
-2027-01-01,South East,1050,147.9,179.6,165.8,200.1,135.9,165.9,81.35,98.78,743,921,https://ukfuelprices.uk/region/south-east/
-2027-01-01,East of England,747,148.2,179.1,166.2,199.3,137.6,156.9,81.51,98.51,550,649,https://ukfuelprices.uk/region/east-of-england/
+2027-01-02,North East,306,144,175.9,162.1,195,138.9,167.9,79.2,96.75,168,251,https://ukfuelprices.uk/region/north-east/
+2027-01-02,Yorkshire and the Humber,630,145.6,177.5,164.1,195.9,139.5,169.6,80.08,97.63,414,546,https://ukfuelprices.uk/region/yorkshire-and-the-humber/
+2027-01-02,North West,878,146.1,178.1,164.8,197.6,137.7,144.9,80.36,97.96,506,717,https://ukfuelprices.uk/region/north-west/
+2027-01-02,West Midlands,667,147.1,177.8,166.1,198,136.9,162.9,80.91,97.79,436,554,https://ukfuelprices.uk/region/west-midlands/
+2027-01-02,South West,787,147.2,178,164.6,197.6,138.5,167.9,80.96,97.9,460,630,https://ukfuelprices.uk/region/south-west/
+2027-01-02,East Midlands,645,147.5,178.6,165.6,197.7,137.7,168.9,81.13,98.23,395,502,https://ukfuelprices.uk/region/east-midlands/
+2027-01-02,London,512,147.7,179.5,166.2,199.5,138.9,167.9,81.23,98.73,360,458,https://ukfuelprices.uk/region/london/
+2027-01-02,South East,1050,147.7,179.4,165.5,199.7,135.9,165.9,81.23,98.67,686,893,https://ukfuelprices.uk/region/south-east/
+2027-01-02,East of England,747,148.1,178.9,166,199,135.7,166.9,81.46,98.4,489,630,https://ukfuelprices.uk/region/east-of-england/

@@ -1,34 +1,32 @@
 snapshot_date,brand,is_supermarket,members_only,stations_total,e10_avg_ppl,b7s_avg_ppl,e5_avg_ppl,b7p_avg_ppl,e10_low_ppl,b7s_low_ppl,e10_55l_gbp,b7s_55l_gbp,e10_fresh_n,b7s_fresh_n,page_url
-2027-01-01,Go,false,false,40,136.2,163.9,142.9,168.9,131.9,161.9,74.91,90.15,4,4,https://ukfuelprices.uk/brand/go/
-2027-01-01,Nicholl Oils,false,false,31,137.6,167.2,,,134.9,159.7,75.68,91.96,15,22,https://ukfuelprices.uk/brand/nicholl-oils/
-2027-01-01,Maxol,false,false,99,137.8,167.1,147.4,174,134.9,163.9,75.79,91.91,67,72,https://ukfuelprices.uk/brand/maxol/
-2027-01-01,Circle K,false,false,52,138.4,165,148.1,170.5,135.9,159.9,76.12,90.75,15,22,https://ukfuelprices.uk/brand/circle-k/
-2027-01-01,Costco,false,true,23,138.6,170.5,148.4,,134.9,163.9,76.23,93.78,23,23,https://ukfuelprices.uk/brand/costco/
-2027-01-01,Emo,false,false,18,138.9,167.7,,,136.9,163.9,76.4,92.24,7,8,https://ukfuelprices.uk/brand/emo/
-2027-01-01,Solo,false,false,54,139,166,151.4,169.9,134.9,159.9,76.45,91.3,9,23,https://ukfuelprices.uk/brand/solo/
-2027-01-01,Tate Oil,false,false,11,143.4,175.1,,,140.9,168.9,78.87,96.31,4,6,https://ukfuelprices.uk/brand/tate-oil/
-2027-01-01,Morrisons,true,false,344,143.8,175.3,161.7,185.5,136.9,165.9,79.09,96.42,233,336,https://ukfuelprices.uk/brand/morrisons/
-2027-01-01,Texaco,false,false,455,144.7,175.8,161.7,192.5,134.9,159.8,79.58,96.69,295,344,https://ukfuelprices.uk/brand/texaco/
-2027-01-01,Spar,false,false,30,144.9,175.7,156,187.6,134.9,162.9,79.69,96.64,23,25,https://ukfuelprices.uk/brand/spar/
-2027-01-01,Jet,false,false,329,145,176.9,162.2,194.1,136.9,167.9,79.75,97.3,215,258,https://ukfuelprices.uk/brand/jet/
-2027-01-01,Sainsbury's,true,false,316,145.1,177,157.1,,136.9,156.9,79.81,97.35,224,284,https://ukfuelprices.uk/brand/sainsbury-s/
-2027-01-01,Valero,false,false,184,145.2,176.3,164.2,195.3,136.7,156.4,79.86,96.97,121,172,https://ukfuelprices.uk/brand/valero/
-2027-01-01,Co-op,false,false,24,145.2,177.5,157.4,190.3,139.9,174.9,79.86,97.63,15,18,https://ukfuelprices.uk/brand/co-op/
-2027-01-01,Total,false,false,32,146,177.7,166.1,193.8,142.9,169.9,80.3,97.74,22,28,https://ukfuelprices.uk/brand/total/
-2027-01-01,Essar,false,false,53,146.1,175.9,165.7,190.7,139.9,162.9,80.36,96.75,35,42,https://ukfuelprices.uk/brand/essar/
-2027-01-01,EG On The Move,false,false,185,146.4,179.1,166.2,198,137.7,170.7,80.52,98.51,148,175,https://ukfuelprices.uk/brand/eg-on-the-move/
-2027-01-01,Harvest Energy,false,false,13,146.4,179.2,168.1,,145.9,173.7,80.52,98.56,11,11,https://ukfuelprices.uk/brand/harvest-energy/
-2027-01-01,Esso,false,false,1170,146.5,178,163.7,195.1,137.9,166.9,80.58,97.9,834,1080,https://ukfuelprices.uk/brand/esso/
-2027-01-01,Tesco,true,false,516,146.7,177.7,157.4,,136.9,164.9,80.68,97.74,239,473,https://ukfuelprices.uk/brand/tesco/
-2027-01-01,Gulf,false,false,308,147.1,178.3,165.2,194.8,137.7,168.9,80.91,98.07,191,190,https://ukfuelprices.uk/brand/gulf/
-2027-01-01,Asda,true,false,763,147.2,178.6,168.1,200.3,136.9,164.7,80.96,98.23,614,718,https://ukfuelprices.uk/brand/asda/
-2027-01-01,Murco,false,false,177,147.3,177.9,165.6,188.1,139.5,144.9,81.02,97.85,108,122,https://ukfuelprices.uk/brand/murco/
-2027-01-01,Independent,false,false,680,147.7,177.3,161.2,190.8,134.9,159.9,81.23,97.52,236,310,https://ukfuelprices.uk/brand/independent/
-2027-01-01,Shell,false,false,892,148.1,179.8,169.1,201.7,139.9,168.9,81.46,98.89,664,820,https://ukfuelprices.uk/brand/shell/
-2027-01-01,Applegreen,false,false,13,148.8,180.9,160.9,194.9,145.9,177.9,81.84,99.5,8,7,https://ukfuelprices.uk/brand/applegreen/
-2027-01-01,BP,false,false,1093,149.2,180.1,168.6,199.5,135.9,165.9,82.06,99.06,812,991,https://ukfuelprices.uk/brand/bp/
-2027-01-01,Pace,false,false,56,150.1,180.1,160.9,197.9,139.9,169.9,82.56,99.06,18,24,https://ukfuelprices.uk/brand/pace/
-2027-01-01,Gleaner,false,false,27,150.5,180.6,169.7,,144.5,174.5,82.78,99.33,21,21,https://ukfuelprices.uk/brand/gleaner/
-2027-01-01,Highland Fuels,false,false,28,151.4,180,166.3,179.9,146.9,169.9,83.27,99,14,21,https://ukfuelprices.uk/brand/highland-fuels/
-2027-01-01,Central Convenience,false,false,18,151.6,181.5,164.8,192.5,148.9,176.9,83.38,99.83,13,18,https://ukfuelprices.uk/brand/central-convenience/
-2027-01-01,Welcome Break,false,false,39,152.6,182.8,164.6,194.8,148.9,179.9,83.93,100.54,12,10,https://ukfuelprices.uk/brand/welcome-break/
+2027-01-02,Go,false,false,40,135.4,163.9,142.9,168.9,131.9,161.9,74.47,90.15,2,2,https://ukfuelprices.uk/brand/go/
+2027-01-02,Nicholl Oils,false,false,31,137.8,167.6,,,134.9,162.9,75.79,92.18,9,18,https://ukfuelprices.uk/brand/nicholl-oils/
+2027-01-02,Maxol,false,false,99,137.8,167.1,147.4,174,134.9,163.9,75.79,91.91,64,68,https://ukfuelprices.uk/brand/maxol/
+2027-01-02,Circle K,false,false,52,138.5,165.2,148.9,170.5,135.9,161.9,76.18,90.86,13,21,https://ukfuelprices.uk/brand/circle-k/
+2027-01-02,Costco,false,true,23,138.6,170.5,147.1,,134.9,163.9,76.23,93.78,23,23,https://ukfuelprices.uk/brand/costco/
+2027-01-02,Emo,false,false,18,139.2,167.9,,,136.9,163.9,76.56,92.35,6,7,https://ukfuelprices.uk/brand/emo/
+2027-01-02,Solo,false,false,54,139.5,166.1,151.4,169.9,135.9,159.9,76.72,91.36,8,20,https://ukfuelprices.uk/brand/solo/
+2027-01-02,Tate Oil,false,false,11,143.7,176.5,,,140.9,173.9,79.04,97.08,4,5,https://ukfuelprices.uk/brand/tate-oil/
+2027-01-02,Morrisons,true,false,344,143.8,175.3,,185.5,136.9,165.9,79.09,96.42,226,331,https://ukfuelprices.uk/brand/morrisons/
+2027-01-02,Texaco,false,false,455,144.6,175.7,161.4,192.5,134.9,159.8,79.53,96.64,268,329,https://ukfuelprices.uk/brand/texaco/
+2027-01-02,Co-op,false,false,24,144.6,176.6,157.2,187.7,139.9,174.9,79.53,97.13,11,14,https://ukfuelprices.uk/brand/co-op/
+2027-01-02,Jet,false,false,329,144.9,176.7,161.8,193.8,136.9,167.9,79.69,97.19,192,252,https://ukfuelprices.uk/brand/jet/
+2027-01-02,Sainsbury's,true,false,316,144.9,176.7,156.9,,136.9,164.9,79.69,97.19,228,288,https://ukfuelprices.uk/brand/sainsbury-s/
+2027-01-02,Valero,false,false,184,145.1,176.2,164,194.8,136.7,158.9,79.81,96.91,112,168,https://ukfuelprices.uk/brand/valero/
+2027-01-02,Spar,false,false,30,145.2,175.7,156.7,187.6,134.9,162.9,79.86,96.64,21,25,https://ukfuelprices.uk/brand/spar/
+2027-01-02,Total,false,false,32,146,177.7,166.1,193.6,142.9,169.9,80.3,97.74,22,28,https://ukfuelprices.uk/brand/total/
+2027-01-02,Essar,false,false,53,146,175.3,165.7,189.9,139.9,162.9,80.3,96.42,30,38,https://ukfuelprices.uk/brand/essar/
+2027-01-02,Esso,false,false,1170,146.4,177.8,163.6,194.4,137.9,166.9,80.52,97.79,736,1036,https://ukfuelprices.uk/brand/esso/
+2027-01-02,EG On The Move,false,false,185,146.4,179,166.1,198,138.7,170.7,80.52,98.45,142,174,https://ukfuelprices.uk/brand/eg-on-the-move/
+2027-01-02,Tesco,true,false,516,146.7,177.6,157.4,,136.9,164.9,80.68,97.68,223,466,https://ukfuelprices.uk/brand/tesco/
+2027-01-02,Gulf,false,false,308,146.9,178.1,165.1,194.8,137.7,168.9,80.8,97.96,172,174,https://ukfuelprices.uk/brand/gulf/
+2027-01-02,Asda,true,false,763,147.2,178.6,168,200.1,136.9,164.7,80.96,98.23,607,723,https://ukfuelprices.uk/brand/asda/
+2027-01-02,Murco,false,false,177,147.4,177.8,165.2,190.8,139.5,144.9,81.07,97.79,93,111,https://ukfuelprices.uk/brand/murco/
+2027-01-02,Independent,false,false,679,147.6,177.3,161.3,191.1,134.9,159.9,81.18,97.52,216,280,https://ukfuelprices.uk/brand/independent/
+2027-01-02,Shell,false,false,892,148.1,179.6,169,201.2,139.9,166.9,81.46,98.78,622,806,https://ukfuelprices.uk/brand/shell/
+2027-01-02,Harvest Energy,false,false,14,148.7,178.4,175.9,,146.9,173.7,81.79,98.12,4,4,https://ukfuelprices.uk/brand/harvest-energy/
+2027-01-02,BP,false,false,1093,148.8,179.9,168.2,199.3,135.7,166.9,81.84,98.95,721,962,https://ukfuelprices.uk/brand/bp/
+2027-01-02,Pace,false,false,56,150.1,180.2,160.9,197.9,139.9,169.9,82.56,99.11,18,23,https://ukfuelprices.uk/brand/pace/
+2027-01-02,Gleaner,false,false,27,150.3,180.1,169.7,,144.5,174.5,82.67,99.06,19,19,https://ukfuelprices.uk/brand/gleaner/
+2027-01-02,Central Convenience,false,false,18,151.2,181.5,164.3,192.5,148.9,176.9,83.16,99.83,10,18,https://ukfuelprices.uk/brand/central-convenience/
+2027-01-02,Highland Fuels,false,false,28,151.7,180,161.6,179.9,146.9,169.9,83.44,99,12,19,https://ukfuelprices.uk/brand/highland-fuels/
